@@ -1,0 +1,16 @@
+node_modules/ 
+.env 
+npm-debug.log 
+*.tgz 
+.DS_Store 
+build/ 
+dist/ 
+# Node.js
+node_modules/
+.env
+npm-debug.log
+*.tgz
+.DS_Store
+build/
+dist/
+# Add any other temporary or sensitive files/folders
